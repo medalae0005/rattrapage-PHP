@@ -47,11 +47,9 @@ foreach($students as $student){
     echo "<tr>";
     echo "<td>".$student["nom"]."</td>";
     echo "<td>".$student["prenom"]."</td>";
-
     echo "<td>".$student["notes"][0]."</td>";
     echo "<td>".$student["notes"][1]."</td>";
     echo "<td>".$student["notes"][2]."</td>";
-
     echo "<td>".$moyenne."</td>";
     echo "</tr>";
 }
